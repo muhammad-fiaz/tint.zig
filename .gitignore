@@ -16,7 +16,6 @@ zig-out/
 docgen-cache/
 
 # Editor
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -29,3 +28,5 @@ desktop.ini
 
 # Logs
 *.log
+config.bat
+node_modules
