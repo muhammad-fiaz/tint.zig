@@ -14,8 +14,6 @@
 <a href="https://github.com/muhammad-fiaz/tint.zig/actions/workflows/ci.yml"><img src="https://github.com/muhammad-fiaz/tint.zig/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 <img src="https://img.shields.io/badge/platforms-linux%20%7C%20windows%20%7C%20macos%20%7C%20freebsd-blue" alt="Supported Platforms">
 <a href="https://github.com/muhammad-fiaz/tint.zig/releases/latest"><img src="https://img.shields.io/github/v/release/muhammad-fiaz/tint.zig?label=Latest%20Release&style=flat-square" alt="Latest Release"></a>
-<a href="https://pay.muhammadfiaz.com"><img src="https://img.shields.io/badge/Sponsor-pay.muhammadfiaz.com-ff69b4?style=flat&logo=heart" alt="Sponsor"></a>
-<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/Sponsor-GitHub-pink?style=social&logo=github" alt="GitHub Sponsors"></a>
 <a href="https://hits.sh/muhammad-fiaz/tint.zig/"><img src="https://hits.sh/muhammad-fiaz/tint.zig.svg?label=Visitors&extraCount=0&color=green" alt="Repo Visitors"></a>
 
 <p><em>A fast, minimal terminal color and text styling library for Zig.</em></p>
@@ -24,6 +22,7 @@
 <a href="https://muhammad-fiaz.github.io/tint.zig/api/">API Reference</a> |
 <a href="https://muhammad-fiaz.github.io/tint.zig/guide/getting-started">Quick Start</a> |
 <a href="CONTRIBUTING.md">Contributing</a></b>
+<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 
 </div>
 
@@ -81,7 +80,7 @@
 |----------|--------|---------|-----|
 | **Linux** | Yes | Yes | Yes |
 | **Windows** | Yes | Yes | Yes |
-| **macOS** | Yes | Yes (Apple Silicon) | — |
+| **macOS** | Yes | Yes (Apple Silicon) | - |
 | **FreeBSD** | Yes | Yes | Yes |
 
 ### Cross-Compilation
@@ -119,10 +118,10 @@ zig fetch --save git+https://github.com/muhammad-fiaz/tint.zig.git
 
 ```zig
 .dependencies = .{
-    .tint = .{
-        .url = "https://github.com/muhammad-fiaz/tint.zig/archive/refs/tags/0.0.2.tar.gz",
-        .hash = "...", // Run `zig fetch --save <url>` to generate the hash.
-    },
+ .tint = .{
+ .url = "https://github.com/muhammad-fiaz/tint.zig/archive/refs/tags/0.0.2.tar.gz",
+ .hash = "...", // Run `zig fetch --save <url>` to generate the hash.
+ },
 },
 ```
 
@@ -130,10 +129,10 @@ zig fetch --save git+https://github.com/muhammad-fiaz/tint.zig.git
 
 ```zig
 .dependencies = .{
-    .tint = .{
-        .url = "git+https://github.com/muhammad-fiaz/tint.zig.git",
-        .hash = "...", // Run `zig fetch --save <url>` to generate the hash.
-    },
+ .tint = .{
+ .url = "git+https://github.com/muhammad-fiaz/tint.zig.git",
+ .hash = "...", // Run `zig fetch --save <url>` to generate the hash.
+ },
 },
 ```
 
@@ -149,9 +148,9 @@ To use a local checkout from another project:
 
 ```zig
 .dependencies = .{
-    .tint = .{
-        .path = "../tint.zig",
-    },
+ .tint = .{
+ .path = "../tint.zig",
+ },
 },
 ```
 
@@ -159,8 +158,8 @@ To use a local checkout from another project:
 
 ```zig
 const tint_dep = b.dependency("tint", .{
-    .target = target,
-    .optimize = optimize,
+ .target = target,
+ .optimize = optimize,
 });
 
 exe.root_module.addImport("tint", tint_dep.module("tint"));
@@ -175,23 +174,23 @@ const std = @import("std");
 const tint = @import("tint");
 
 pub fn main() void {
-    const reset = tint.ansi.reset.all;
+ const reset = tint.ansi.reset.all;
 
-    // Colors are values.
-    std.debug.print("{s}Error: something went wrong!{s}\n", .{
-        tint.color.red.fg().slice(),
-        reset,
-    });
+ // Colors are values.
+ std.debug.print("{s}Error: something went wrong!{s}\n", .{
+ tint.color.red.fg().slice(),
+ reset,
+ });
 
-    // Any space converts to any other.
-    std.debug.print("{s}Custom color{s}\n", .{
-        tint.color.hex(0xFF6600).fg().slice(),
-        reset,
-    });
+ // Any space converts to any other.
+ std.debug.print("{s}Custom color{s}\n", .{
+ tint.color.hex(0xFF6600).fg().slice(),
+ reset,
+ });
 
-    // Styles compose fluently.
-    const errorStyle = tint.style.bold.fg(tint.color.hex(0xEF4444));
-    std.debug.print("{s}Bold error!{s}\n", .{ errorStyle.toAnsi().slice(), reset });
+ // Styles compose fluently.
+ const errorStyle = tint.style.bold.fg(tint.color.hex(0xEF4444));
+ std.debug.print("{s}Bold error!{s}\n", .{ errorStyle.toAnsi().slice(), reset });
 }
 ```
 
@@ -300,4 +299,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for full details.
 
 MIT License - see [LICENSE](LICENSE) for details.
 
+## Support
 
+If this project helps you, support its development through [GitHub Sponsors](https://github.com/sponsors/muhammad-fiaz).
