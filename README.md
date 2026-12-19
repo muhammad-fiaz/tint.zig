@@ -15,6 +15,7 @@
 <img src="https://img.shields.io/badge/platforms-linux%20%7C%20windows%20%7C%20macos%20%7C%20freebsd-blue" alt="Supported Platforms">
 <a href="https://github.com/muhammad-fiaz/tint.zig/releases/latest"><img src="https://img.shields.io/github/v/release/muhammad-fiaz/tint.zig?label=Latest%20Release&style=flat-square" alt="Latest Release"></a>
 <a href="https://hits.sh/muhammad-fiaz/tint.zig/"><img src="https://hits.sh/muhammad-fiaz/tint.zig.svg?label=Visitors&extraCount=0&color=green" alt="Repo Visitors"></a>
+<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 
 <p><em>A fast, minimal terminal color and text styling library for Zig.</em></p>
 
@@ -22,7 +23,6 @@
 <a href="https://muhammad-fiaz.github.io/tint.zig/api/">API Reference</a> |
 <a href="https://muhammad-fiaz.github.io/tint.zig/guide/getting-started">Quick Start</a> |
 <a href="CONTRIBUTING.md">Contributing</a></b>
-<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 
 </div>
 
